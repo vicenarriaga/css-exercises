@@ -1,1 +1,24 @@
-/* Add CSS Styling */
+* {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+p:nth-child(odd)
+{
+    background-color: pink;
+}
+
+#secondElement{
+    color: blue;
+    font-size: 36px;
+}
+
+#thirdElement
+{
+    font-size: 24px;
+}
+
+#fourthElement
+{
+    background-color: rgb(83, 206, 83);
+    font-weight: bold;
+}
